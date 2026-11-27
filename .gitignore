@@ -1,0 +1,15 @@
+# Dependencias de Node (se recuperan con npm install)
+node_modules/
+
+# Variables de entorno: contraseñas de MySQL y correo
+.env
+.env.*
+!.env.example
+
+# Registros y archivos del sistema
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuración personal del editor
+.vscode/
